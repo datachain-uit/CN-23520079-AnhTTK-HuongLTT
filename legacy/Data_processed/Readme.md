@@ -6,16 +6,16 @@ This repository contains the processed datasets used for training and evaluating
 
 The dataset is divided into training, validation, and test sets. The training set contains different versions generated using different data augmentation methods, while the validation and test sets are kept unchanged across experiments.
 
-| Set   | Version       | Augmentation  | Excellent |      Good |   Dropout | Total Samples | Dataset                                                            |
-| ----- | ------------- | ------------- | --------: | --------: | --------: | ------------: | ------------------------------------------------------------------ |
-| Train | VMedian       | –             |     1,783 |     4,839 | 1,852,997 |     1,859,619 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-dataset)     |
-| Train | VSMOTE        | SMOTE         | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 | [Kaggle](https://www.kaggle.com/datasets/uyentran10/lo-smote-test) |
-| Train | VGAN          | GAN           | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-gan-test)    |
-| Train | VK-MeansSMOTE | K-Means SMOTE | 1,852,995 | 1,852,995 | 1,852,997 |     5,558,987 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-dataset)     |
-| Train | VSMOTifiedGAN | SMOTified GAN | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-dataset)     |
-| Train | VKSGAN        | KSGAN         | 1,852,995 | 1,852,995 | 1,852,997 |     5,558,987 | [Kaggle](https://www.kaggle.com/datasets/hngliththu/cdsmote-gan)   |
-| Val   | All           | –             |       223 |       605 |   231,625 |       232,453 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-dataset)     |
-| Test  | All           | –             |       223 |       605 |   231,624 |       232,452 | [Kaggle](https://www.kaggle.com/datasets/anhtran10/lo-dataset)     |
+| Set   | Version       | Augmentation  | Excellent |      Good |   Dropout | Total Samples |
+| ----- | ------------- | ------------- | --------: | --------: | --------: | ------------: |
+| Train | VMedian       | –             |     1,783 |     4,839 | 1,852,997 |     1,859,619 |
+| Train | VSMOTE        | SMOTE         | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 |
+| Train | VGAN          | GAN           | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 |
+| Train | VK-MeansSMOTE | K-Means SMOTE | 1,852,995 | 1,852,995 | 1,852,997 |     5,558,987 |
+| Train | VSMOTifiedGAN | SMOTified GAN | 1,852,997 | 1,852,997 | 1,852,997 |     5,558,991 |
+| Train | VKSGAN        | KSGAN         | 1,852,995 | 1,852,995 | 1,852,997 |     5,558,987 |
+| Val   | All           | –             |       223 |       605 |   231,625 |       232,453 |
+| Test  | All           | –             |       223 |       605 |   231,624 |       232,452 |
 
 ## Dataset Details
 
@@ -35,14 +35,4 @@ The validation and test sets are shared across all training configurations and a
 - **Val**: Validation set containing 232,453 samples.
 - **Test**: Test set containing 232,452 samples.
 
-## Dataset Access
-
-The datasets can be accessed through the following Kaggle resources:
-
-- **VMedian**: The `Median/Median` directory in the [Kaggle dataset](https://www.kaggle.com/datasets/anhtran10/lo-dataset).
-- **VSMOTE**: [Kaggle dataset](https://www.kaggle.com/datasets/uyentran10/lo-smote-test).
-- **VGAN**: [Kaggle dataset](https://www.kaggle.com/datasets/anhtran10/lo-gan-test).
-- **VK-MeansSMOTE**: The `Median/Median` directory in the [Kaggle dataset](https://www.kaggle.com/datasets/anhtran10/lo-dataset).
-- **VSMOTifiedGAN**: The `Median/Median` directory in the [Kaggle dataset](https://www.kaggle.com/datasets/anhtran10/lo-dataset).
-- **VKSGAN**: [Kaggle dataset](https://www.kaggle.com/datasets/hngliththu/cdsmote-gan).
-- **Validation and Test sets**: The `Median/Median` directory in the [Kaggle dataset](https://www.kaggle.com/datasets/anhtran10/lo-dataset).
+**Note:** The SoICT 2026 stage datasets are no longer distributed and have been removed from Kaggle due to v1 label errors. Current experiments use the private `LO_V3_1` release.
