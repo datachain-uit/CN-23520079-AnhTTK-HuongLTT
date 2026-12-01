@@ -60,12 +60,13 @@ def check_grain(tv: pd.DataFrame, test_p4: pd.DataFrame) -> list[str]:
 
 def check_offerings(split_manifest: pd.DataFrame) -> list[str]:
     fails = []
-    unit = ["window_id", "offering_id", "timeline_source"]
+    wcol = "window" if "window" in split_manifest.columns else "window_id"
+    unit = [wcol, "offering_id", "timeline_source"]
     multi = split_manifest.groupby(unit)["split"].nunique()
     if (multi > 1).any():
         fails.append(f"split: {int((multi > 1).sum())} offering units in more than one split")
     ends = pd.to_datetime(split_manifest["offering_end_date"])
-    for window, frame in split_manifest.assign(_end=ends).groupby("window_id"):
+    for window, frame in split_manifest.assign(_end=ends).groupby(wcol):
         tau = frame.loc[frame["split"] == "train", "_end"].max()
         first_eval = frame.loc[frame["split"] != "train", "_end"].min()
         if not tau <= first_eval:
@@ -148,7 +149,7 @@ def main(argv=None) -> int:
     keys = ["window", "split", "enrollment_id", "offering_id", "timeline_source",
             "LO_performance_label_3", "performance_score"]
     fails = check_identity(json.loads(args.identity.read_text(encoding="utf-8")))
-    fails += check_offerings(_read(args.split_manifest, ["window_id", "split", "offering_id", "timeline_source",
+    fails += check_offerings(_read(args.split_manifest, ["window","window_id", "split", "offering_id", "timeline_source",
                                                          "offering_end_date"], args.window))
     tv = _read(args.train_validation, keys, args.window)
     prefixes = {p: _read(args.test_prefix_root / p, None, args.window) for p in PHASES}
