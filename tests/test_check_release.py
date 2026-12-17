@@ -103,3 +103,11 @@ def test_cli_end_to_end(tmp_path):
     assert code == 0 and report["fails"] == []
     assert report["warns"]                                   # dữ liệu giả lập không khớp số của registry
     assert report["test_primary_risk_set_share"]["P1"] == 1.0
+    
+def test_clean_release_with_window_column_passes_hard_checks():
+    manifest, tv, prefixes = tiny_release()
+    manifest_win = manifest.rename(columns={"window_id": "window"})
+    assert chk.check_offerings(manifest_win) == []
+    assert chk.check_grain(tv, prefixes["P4"]) == []
+    assert chk.check_labels(tv) == []
+    assert chk.check_test_prefixes(prefixes) == []
