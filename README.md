@@ -11,7 +11,7 @@
 
 ```bash
 # Clone fork and run bf16 smoke test
-git clone -b ksgan/CN-23520079-AnhTTK-HuongLTT [https://github.com/trankimanh25/CD3](https://github.com/trankimanh25/CD3) /kaggle/working/cd3
+git clone -b ksgan/CN-23520079-AnhTTK-HuongLTT https://github.com/trankimanh25/CD3.git /kaggle/working/cd3
 python src/kaggle/kaggle_bf16_smoke.py --cd3-root /kaggle/working/cd3 --out bf16_smoke_T4.json
 
 # Run unit tests (21 tests)
