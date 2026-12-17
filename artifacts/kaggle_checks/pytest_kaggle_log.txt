@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.16, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /kaggle/working
+plugins: anyio-4.15.1, langsmith-0.14.12, platformdirs-4.13.5, typeguard-4.6.0
+collecting ... collected 21 items
+
+tests/test_check_release.py::test_identity_is_checked_exactly PASSED     [  4%]
+tests/test_check_release.py::test_clean_release_passes_hard_checks PASSED [  9%]
+tests/test_check_release.py::test_enrollment_in_two_splits_and_duplicates_fail PASSED [ 14%]
+tests/test_check_release.py::test_offering_in_two_splits_or_late_train_label_fails PASSED [ 19%]
+tests/test_check_release.py::test_band_violation_fails PASSED            [ 23%]
+tests/test_check_release.py::test_future_value_in_prefix_fails PASSED    [ 28%]
+tests/test_check_release.py::test_cli_end_to_end PASSED                  [ 33%]
+tests/test_kaggle_tools.py::test_smoke_run_writes_sealed_test_and_hashed_ids PASSED [ 38%]
+tests/test_kaggle_tools.py::test_same_inputs_give_same_run_id_and_predictions PASSED [ 42%]
+tests/test_kaggle_tools.py::test_missing_salt_is_refused PASSED          [ 47%]
+tests/test_kaggle_tools.py::test_role_seed_matches_cd3_runner PASSED     [ 52%]
+tests/test_kaggle_tools.py::test_parity_comparison PASSED                [ 57%]
+tests/test_kaggle_tools.py::test_bf16_smoke_runs_and_reports_every_architecture PASSED [ 61%]
+../cd3/tests/test_ksgan.py::test_identity_refiner_equals_cdsmote_v2 PASSED [ 66%]
+../cd3/tests/test_ksgan.py::test_counts_follow_ir10_k10_and_majority_untouched PASSED [ 71%]
+../cd3/tests/test_ksgan.py::test_parents_share_class_and_cluster PASSED  [ 76%]
+../cd3/tests/test_ksgan.py::test_shift_is_bounded_and_frozen_outside_editable PASSED [ 80%]
+../cd3/tests/test_ksgan.py::test_invalid_refiner_output_raises PASSED    [ 85%]
+../cd3/tests/test_ksgan.py::test_same_seed_same_output_different_seed_differs PASSED [ 90%]
+../cd3/tests/test_ksgan.py::test_materialize_with_cd3_ledger_keeps_masks_and_identities PASSED [ 95%]
+../cd3/tests/test_ksgan.py::test_residual_gan_refiner_is_deterministic_and_bounded PASSED [100%]
+
+============================== 21 passed in 9.06s ==============================

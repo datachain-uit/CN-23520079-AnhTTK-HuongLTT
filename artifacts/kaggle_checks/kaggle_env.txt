@@ -1,0 +1,6 @@
+torch==2.11.0+cu130
+pandas==2.3.3
+numpy==2.1.3
+pyarrow==23.0.1
+pytest==8.4.2
+GPU: Tesla T4

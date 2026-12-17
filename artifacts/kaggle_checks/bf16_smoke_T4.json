@@ -1,0 +1,80 @@
+{
+  "torch": "2.11.0+cu130",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "is_bf16_supported": true,
+  "batch_size": 2048,
+  "dynamic_dim": 86,
+  "static_dim": 13,
+  "results": [
+    {
+      "architecture": "rnn",
+      "mode": "bf16_amp",
+      "ok": true,
+      "bf16_active": true,
+      "seconds_per_train_step": 0.004595877349987632,
+      "estimated_train_minutes_per_epoch_W1": 0.06687001544232005
+    },
+    {
+      "architecture": "rnn",
+      "mode": "fp32",
+      "ok": true,
+      "bf16_active": false,
+      "seconds_per_train_step": 0.0052996272999990875,
+      "estimated_train_minutes_per_epoch_W1": 0.07710957721498672
+    },
+    {
+      "architecture": "lstm",
+      "mode": "bf16_amp",
+      "ok": true,
+      "bf16_active": true,
+      "seconds_per_train_step": 0.004757229300003019,
+      "estimated_train_minutes_per_epoch_W1": 0.06921768631504394
+    },
+    {
+      "architecture": "lstm",
+      "mode": "fp32",
+      "ok": true,
+      "bf16_active": false,
+      "seconds_per_train_step": 0.009734739799998237,
+      "estimated_train_minutes_per_epoch_W1": 0.14164046408997433
+    },
+    {
+      "architecture": "gru",
+      "mode": "bf16_amp",
+      "ok": true,
+      "bf16_active": true,
+      "seconds_per_train_step": 0.0037017335000030017,
+      "estimated_train_minutes_per_epoch_W1": 0.05386022242504367
+    },
+    {
+      "architecture": "gru",
+      "mode": "fp32",
+      "ok": true,
+      "bf16_active": false,
+      "seconds_per_train_step": 0.005901149100006364,
+      "estimated_train_minutes_per_epoch_W1": 0.08586171940509259
+    },
+    {
+      "architecture": "bilstm",
+      "mode": "bf16_amp",
+      "ok": true,
+      "bf16_active": true,
+      "seconds_per_train_step": 0.011165316299994288,
+      "estimated_train_minutes_per_epoch_W1": 0.16245535216491688
+    },
+    {
+      "architecture": "bilstm",
+      "mode": "fp32",
+      "ok": true,
+      "bf16_active": false,
+      "seconds_per_train_step": 0.06087101560000008,
+      "estimated_train_minutes_per_epoch_W1": 0.8856732769800011
+    }
+  ],
+  "note": "Ước lượng chỉ tính 873 bước huấn luyện mỗi epoch; chưa tính chấm validation (78090 dòng x 4 prefix) và đọc dữ liệu."
+}

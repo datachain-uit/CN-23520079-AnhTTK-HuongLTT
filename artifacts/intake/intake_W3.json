@@ -1,0 +1,75 @@
+{
+  "fails": [],
+  "warns": [],
+  "counts": [
+    {
+      "window": "W3",
+      "split": "train",
+      "label": "I/D",
+      "observed": 2338176,
+      "registry": 2338176
+    },
+    {
+      "window": "W3",
+      "split": "train",
+      "label": "G",
+      "observed": 5823,
+      "registry": 5823
+    },
+    {
+      "window": "W3",
+      "split": "train",
+      "label": "E",
+      "observed": 1925,
+      "registry": 1925
+    },
+    {
+      "window": "W3",
+      "split": "validation",
+      "label": "I/D",
+      "observed": 129283,
+      "registry": 129283
+    },
+    {
+      "window": "W3",
+      "split": "validation",
+      "label": "G",
+      "observed": 94,
+      "registry": 94
+    },
+    {
+      "window": "W3",
+      "split": "validation",
+      "label": "E",
+      "observed": 49,
+      "registry": 49
+    },
+    {
+      "window": "W3",
+      "split": "test",
+      "label": "I/D",
+      "observed": 128965,
+      "registry": 128965
+    },
+    {
+      "window": "W3",
+      "split": "test",
+      "label": "G",
+      "observed": 1079,
+      "registry": 1079
+    },
+    {
+      "window": "W3",
+      "split": "test",
+      "label": "E",
+      "observed": 29,
+      "registry": 29
+    }
+  ],
+  "test_primary_risk_set_share": {
+    "P1": 1.0,
+    "P2": 1.0,
+    "P3": 1.0,
+    "P4": 1.0
+  }
+}
